@@ -9,7 +9,6 @@ Most of my day-to-day work lives in private repos around **Shipping Factory**, a
 - Running multi-agent workflows across Claude Code, Codex, Antigravity, and Grok bots
 - Cross-model reviews so no model grades its own homework (plus forcing a "simpler alternative" check before any agent adds complexity)
 - Moving repeated agent failures out of prompts and into deterministic scripts and hooks instead of yelling at the prompt harder
-- Context, memory, and deleting rules the moment they start turning smart models into bureaucrats
 
 **A bit about me**
 
