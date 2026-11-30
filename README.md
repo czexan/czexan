@@ -1,14 +1,19 @@
-# czexan
+# Hi, I'm czexan
 
-Building multi-agent software workflows and small open tools. Most day-to-day work lives in private repos; public notes and reusable pieces land here as they stabilize.
+AI-pilled PM building software with multi-agent workflows.
 
-## Currently building
+Most of my day-to-day work lives in private repos around **Shipping Factory**, a personal multi-agent setup for taking product ideas from early shaping to live software (public notes and extracts coming soon).
 
-- **Shipping Factory:** a personal multi-agent software factory for taking product ideas from shaping to verified, live software (details coming soon).
+**Lately, I've been obsessed with**
 
-## Principles
+- Running multi-agent workflows across Claude Code, Codex, Antigravity, and Grok bots
+- Cross-model reviews so no model grades its own homework (plus forcing a "simpler alternative" check before any agent adds complexity)
+- Moving repeated agent failures out of prompts and into deterministic scripts and hooks instead of yelling at the prompt harder
+- Context, memory, and deleting rules the moment they start turning smart models into bureaucrats
+- Throwaway prototypes to kill bad product bets in days instead of quarters
 
-- **Problem before code:** test risky assumptions with small throwaway prototypes before committing to full builds.
-- **Human judgment, bounded execution:** keep taste, direction, and irreversible calls with a person, and back repeatable verification with deterministic checks rather than prose rules alone.
-- **Independent review:** separate planning, building, and review across different models and setups, and check for a simpler alternative before accepting complexity.
-- **Shared layers over one-offs:** fix recurring friction once in reusable tools and context, and retire rules when their drag outweighs their value.
+**A bit about me**
+
+Product manager by craft, builder by habit. I care about what is worth building, keeping human taste in charge, and figuring out how much of software delivery one person can actually delegate without shipping slop.
+
+If you're building with agents and hitting the same reliability, eval, or complexity walls, always down to compare notes.
