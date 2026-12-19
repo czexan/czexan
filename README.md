@@ -1,10 +1,10 @@
-### Hi, I'm czexan
+### Hi, I'm Czexan
 
-AI-pilled PM building software with multi-agent workflows.
+AI-pilled PM building software with multi-agentic workflows.
 
-I work full time developing **Shipping Factory**, a system for optimizing how agents build and maintain real software over the long run without the quality slipping.
+I work full time developing the **Shipping Factory**, a system for optimizing how agents build and maintain real software over the long run without the quality slipping.
 
-The whole point is leverage: multiplying one person's product judgment and taste into the output of a small engineering team. I rely on clear principles over heavy process and cut complexity before it piles up. Tools and models move fast, so I keep every piece easy to replace.
+The whole design and optimization is around the leverage: The leverage in multiplying a single human's strategic judgment and taste into the output of a small engineering team. I rely on clear principles over heavy overbuilt processes and cut complexity before it piles up. Tools and models move fast, so I keep every piece easy to iterate on or replace indivually.
 
 Areas I'm exploring:
 
